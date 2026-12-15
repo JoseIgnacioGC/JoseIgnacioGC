@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img alt="Stats" src="./assets/stats-dark.svg" width="52%" />
+    <img alt="Stats" src="./assets/stats-dark.svg" width="90%" />
   </picture>
 </p>
 
