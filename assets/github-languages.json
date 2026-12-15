@@ -1,8 +1,8 @@
 {
   "updatedAt": "2026-12-15",
   "username": "JoseIgnacioGC",
-  "totalBytes": 7428948,
-  "totalRepos": 28,
+  "totalBytes": 7304654,
+  "totalRepos": 26,
   "organizations": [
     "College-Homework-Repos",
     "Proyecto-sala-de-estudio",
@@ -12,19 +12,29 @@
     "editnovel"
   ],
   "excludedLanguages": [
+    "Astro",
     "Batchfile",
+    "CSS",
     "Dockerfile",
     "EJS",
+    "HTML",
     "Just",
+    "Less",
     "Makefile",
     "Mako",
-    "Procfile"
+    "Markdown",
+    "Procfile",
+    "SCSS",
+    "Sass",
+    "Shell",
+    "TeX",
+    "Typst"
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 4779377,
-      "percentage": 64.4,
+      "bytes": 4780093,
+      "percentage": 65.5,
       "repos": 11,
       "colorLight": "#1d5fd6",
       "colorDark": "#4e92ff"
@@ -32,7 +42,7 @@
     {
       "name": "Rust",
       "bytes": 1161696,
-      "percentage": 15.6,
+      "percentage": 15.9,
       "repos": 10,
       "colorLight": "#cf3510",
       "colorDark": "#ff542b"
@@ -40,7 +50,7 @@
     {
       "name": "Python",
       "bytes": 916914,
-      "percentage": 12.3,
+      "percentage": 12.6,
       "repos": 5,
       "colorLight": "#b57c08",
       "colorDark": "#eab038"
@@ -48,18 +58,10 @@
     {
       "name": "JavaScript",
       "bytes": 408503,
-      "percentage": 5.5,
+      "percentage": 5.6,
       "repos": 13,
       "colorLight": "#0f766e",
       "colorDark": "#2dd4bf"
-    },
-    {
-      "name": "CSS",
-      "bytes": 108351,
-      "percentage": 1.5,
-      "repos": 10,
-      "colorLight": "#475569",
-      "colorDark": "#94a3b8"
     },
     {
       "name": "Go",
@@ -68,14 +70,6 @@
       "repos": 1,
       "colorLight": "#0369a1",
       "colorDark": "#38bdf8"
-    },
-    {
-      "name": "Other",
-      "bytes": 21878,
-      "percentage": 0.3,
-      "repos": 10,
-      "colorLight": "#6b7280",
-      "colorDark": "#71717a"
     }
   ]
 }

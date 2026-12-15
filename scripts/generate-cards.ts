@@ -161,19 +161,26 @@ const KNOWN_ORGS: readonly string[] = [
 ];
 
 const EXCLUDED_LANGUAGES: ReadonlySet<string> = new Set([
-  "Just",
+  "Astro",
+  "Batchfile",
+  "CSS",
   "Dockerfile",
+  "EJS",
+  "HTML",
+  "Just",
+  "Less",
   "Makefile",
   "Mako",
-  "EJS",
+  "Markdown",
   "Procfile",
-  "Batchfile",
+  "SCSS",
+  "Sass",
+  "Shell",
+  "TeX",
+  "Typst",
 ]);
 
-const MERGED_LANGUAGES: Readonly<Record<string, string>> = {
-  SCSS: "CSS",
-  Sass: "CSS",
-};
+const MERGED_LANGUAGES: Readonly<Record<string, string>> = {};
 
 const PALETTE: Readonly<Record<string, ColorPair>> = {
   TypeScript: { light: "#1d5fd6", dark: "#4e92ff" },
