@@ -1,8 +1,8 @@
 {
   "updatedAt": "2026-12-15",
   "username": "JoseIgnacioGC",
-  "totalBytes": 7404883,
-  "totalRepos": 27,
+  "totalBytes": 7428948,
+  "totalRepos": 28,
   "organizations": [
     "College-Homework-Repos",
     "Proyecto-sala-de-estudio",
@@ -23,16 +23,16 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 4755312,
-      "percentage": 64.2,
-      "repos": 10,
+      "bytes": 4779377,
+      "percentage": 64.4,
+      "repos": 11,
       "colorLight": "#1d5fd6",
       "colorDark": "#4e92ff"
     },
     {
       "name": "Rust",
       "bytes": 1161696,
-      "percentage": 15.7,
+      "percentage": 15.6,
       "repos": 10,
       "colorLight": "#cf3510",
       "colorDark": "#ff542b"
@@ -40,7 +40,7 @@
     {
       "name": "Python",
       "bytes": 916914,
-      "percentage": 12.4,
+      "percentage": 12.3,
       "repos": 5,
       "colorLight": "#b57c08",
       "colorDark": "#eab038"
