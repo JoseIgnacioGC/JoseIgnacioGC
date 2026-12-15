@@ -1,4 +1,12 @@
 <p align="center">
+  <a href="https://cv.joseleiva.workers.dev"><strong>cv.joseleiva.workers.dev</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://cv.joseleiva.workers.dev/cv.pdf">CV (PDF)</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/joseignaciogc/">LinkedIn</a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
