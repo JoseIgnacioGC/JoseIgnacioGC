@@ -1,37 +1,34 @@
-name: GitHub-Profile-Summary-Cards
+name: Update Profile Cards
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Se ejecuta automáticamente todos los días a medianoche
-  workflow_dispatch:      # Permite ejecutarlo manualmente
+    - cron: "0 3 * * *"
+  workflow_dispatch:
 
 jobs:
-  build:
+  update-cards:
     runs-on: ubuntu-latest
-    name: generate-github-profile-summary-cards
     permissions:
       contents: write
-      
+
     steps:
       - uses: actions/checkout@v4
 
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: JoseIgnacioGC
-          THEME: radical
-          AUTO_PUSH: false
+      - uses: oven-sh/setup-bun@v2
 
-      - name: Move cards to assets
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Generate Industrial Precision SVG cards
+        env:
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bun run scripts/generate-cards.ts
+
+      - name: Commit updated assets
         run: |
-          mkdir -p assets
-          cp -r profile-summary-card-output/radical/* assets/
-          rm -rf profile-summary-card-output
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/
-          # Limpia la carpeta antigua si existía en git y comitea los cambios
-          git add -A
-          git diff --quiet && git diff --staged --quiet || git commit -m "Update profile summary cards in assets"
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update profile telemetry and language cards"
           git push

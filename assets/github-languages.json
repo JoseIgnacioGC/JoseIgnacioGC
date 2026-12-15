@@ -1,0 +1,81 @@
+{
+  "updatedAt": "2026-12-15",
+  "username": "JoseIgnacioGC",
+  "totalBytes": 7404883,
+  "totalRepos": 27,
+  "organizations": [
+    "College-Homework-Repos",
+    "Proyecto-sala-de-estudio",
+    "Unnamed-Team",
+    "busca-tunido",
+    "busca-tunido-requisitos",
+    "editnovel"
+  ],
+  "excludedLanguages": [
+    "Batchfile",
+    "Dockerfile",
+    "EJS",
+    "Just",
+    "Makefile",
+    "Mako",
+    "Procfile"
+  ],
+  "languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 4755312,
+      "percentage": 64.2,
+      "repos": 10,
+      "colorLight": "#1d5fd6",
+      "colorDark": "#4e92ff"
+    },
+    {
+      "name": "Rust",
+      "bytes": 1161696,
+      "percentage": 15.7,
+      "repos": 10,
+      "colorLight": "#cf3510",
+      "colorDark": "#ff542b"
+    },
+    {
+      "name": "Python",
+      "bytes": 916914,
+      "percentage": 12.4,
+      "repos": 5,
+      "colorLight": "#b57c08",
+      "colorDark": "#eab038"
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 408503,
+      "percentage": 5.5,
+      "repos": 13,
+      "colorLight": "#0f766e",
+      "colorDark": "#2dd4bf"
+    },
+    {
+      "name": "CSS",
+      "bytes": 108351,
+      "percentage": 1.5,
+      "repos": 10,
+      "colorLight": "#475569",
+      "colorDark": "#94a3b8"
+    },
+    {
+      "name": "Go",
+      "bytes": 32229,
+      "percentage": 0.4,
+      "repos": 1,
+      "colorLight": "#0369a1",
+      "colorDark": "#38bdf8"
+    },
+    {
+      "name": "Other",
+      "bytes": 21878,
+      "percentage": 0.3,
+      "repos": 10,
+      "colorLight": "#6b7280",
+      "colorDark": "#71717a"
+    }
+  ]
+}

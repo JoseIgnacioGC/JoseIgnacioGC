@@ -1,10 +1,15 @@
 <p align="center">
-  <img src="./assets/3-stats.svg" alt="Estadísticas generales" width="50%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub Telemetry" src="./assets/stats-dark.svg" width="100%" />
+  </picture>
 </p>
 
-
-----------
-
 <p align="center">
-  <img src="./assets/2-most-commit-language.svg" alt="Lenguajes con más commits" width="80%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
+    <img alt="Languages Distribution" src="./assets/languages-dark.svg" width="100%" />
+  </picture>
 </p>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="316" viewBox="0 0 820 316" role="img" aria-label="Language distribution across 27 repositories for @JoseIgnacioGC">
+  <rect x="0.5" y="0.5" width="819" height="315" rx="4" fill="#faf9f7" stroke="#d1cfc8" />
+  <text x="28" y="34" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#161719">Languages</text>
+  <text x="792" y="34" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#52555b">@JoseIgnacioGC · 27 repos</text>
+  <line x1="28" y1="48" x2="792" y2="48" stroke="#d1cfc8" stroke-width="1" />
+  <g transform="translate(148, 180)">
+    <circle r="59" fill="none" stroke="#d1cfc8" stroke-width="1" stroke-dasharray="2 4" opacity="0.85" />
+    <path d="M1.514,-93.414A2.5,2.5,0,0,1,4.122,-95.911A96,96,0,1,1,-66.026,69.689A2.5,2.5,0,0,1,-66.046,66.078L-48.066,48.663A2.5,2.5,0,0,1,-44.636,48.617A66,66,0,1,0,3.868,-65.887A2.5,2.5,0,0,1,1.514,-68.382Z" fill="#1d5fd6" /><path d="M-68.154,63.902A2.5,2.5,0,0,1,-71.762,63.767A96,96,0,0,1,-94.592,-16.384A2.5,2.5,0,0,1,-91.596,-18.4L-67.138,-13.073A2.5,2.5,0,0,1,-65.2,-10.243A66,66,0,0,0,-50.018,43.061A2.5,2.5,0,0,1,-50.173,46.487Z" fill="#cf3510" /><path d="M-90.952,-21.36A2.5,2.5,0,0,1,-92.837,-24.439A96,96,0,0,1,-55.524,-78.314A2.5,2.5,0,0,1,-51.979,-77.631L-38.391,-56.609A2.5,2.5,0,0,1,-39.013,-53.235A66,66,0,0,0,-63.554,-17.801A2.5,2.5,0,0,1,-66.493,-16.033Z" fill="#b57c08" /><path d="M-49.435,-79.276A2.5,2.5,0,0,1,-48.601,-82.789A96,96,0,0,1,-24.232,-92.891A2.5,2.5,0,0,1,-21.157,-90.999L-15.884,-66.529A2.5,2.5,0,0,1,-17.659,-63.594A66,66,0,0,0,-32.516,-57.434A2.5,2.5,0,0,1,-35.847,-58.253Z" fill="#0f766e" /><path d="M-18.196,-91.637A2.5,2.5,0,0,1,-16.173,-94.628A96,96,0,0,1,-13.173,-95.092A2.5,2.5,0,0,1,-10.341,-92.852L-7.974,-67.933A2.5,2.5,0,0,1,-10.081,-65.226A66,66,0,0,0,-10.097,-65.223A2.5,2.5,0,0,1,-12.923,-67.167Z" fill="#475569" /><path d="M-7.484,-94.804A0.882,0.882,0,1,1,-5.724,-94.927L-4.442,-66A0.153,0.153,0,0,1,-4.746,-65.978Z" fill="#0369a1" /><path d="M-2.712,-95.351A0.6,0.6,0,1,1,-1.513,-95.378L-1.462,-65.984Z" fill="#6b7280" />
+    <text x="0" y="-4" text-anchor="middle" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="600" fill="#161719">27</text>
+    <text x="0" y="16" text-anchor="middle" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161719">repos</text>
+    <text x="0" y="32" text-anchor="middle" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52555b">6 orgs</text>
+  </g>
+  
+        <g transform="translate(292, 82)">
+          <rect x="0" y="3" width="9" height="9" rx="2" fill="#1d5fd6" />
+          <text x="17" y="12" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161719">TypeScript</text>
+          <text x="184" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52555b">10 repos</text>
+          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#161719">64.2%</text>
+          <rect x="0" y="23" width="238" height="3.5" rx="1.75" fill="#e6e4df" />
+          <rect x="0" y="23" width="153" height="3.5" rx="1.75" fill="#1d5fd6" />
+        </g>
+      
+        <g transform="translate(554, 82)">
+          <rect x="0" y="3" width="9" height="9" rx="2" fill="#cf3510" />
+          <text x="17" y="12" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161719">Rust</text>
+          <text x="184" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52555b">10 repos</text>
+          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#161719">15.7%</text>
+          <rect x="0" y="23" width="238" height="3.5" rx="1.75" fill="#e6e4df" />
+          <rect x="0" y="23" width="37" height="3.5" rx="1.75" fill="#cf3510" />
+        </g>
+      
+        <g transform="translate(292, 136)">
+          <rect x="0" y="3" width="9" height="9" rx="2" fill="#b57c08" />
+          <text x="17" y="12" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161719">Python</text>
+          <text x="184" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52555b">5 repos</text>
+          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#161719">12.4%</text>
+          <rect x="0" y="23" width="238" height="3.5" rx="1.75" fill="#e6e4df" />
+          <rect x="0" y="23" width="30" height="3.5" rx="1.75" fill="#b57c08" />
+        </g>
+      
+        <g transform="translate(554, 136)">
+          <rect x="0" y="3" width="9" height="9" rx="2" fill="#0f766e" />
+          <text x="17" y="12" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161719">JavaScript</text>
+          <text x="184" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52555b">13 repos</text>
+          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#161719">5.5%</text>
+          <rect x="0" y="23" width="238" height="3.5" rx="1.75" fill="#e6e4df" />
+          <rect x="0" y="23" width="13" height="3.5" rx="1.75" fill="#0f766e" />
+        </g>
+      
+        <g transform="translate(292, 190)">
+          <rect x="0" y="3" width="9" height="9" rx="2" fill="#475569" />
+          <text x="17" y="12" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161719">CSS</text>
+          <text x="184" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52555b">10 repos</text>
+          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#161719">1.5%</text>
+          <rect x="0" y="23" width="238" height="3.5" rx="1.75" fill="#e6e4df" />
+          <rect x="0" y="23" width="4" height="3.5" rx="1.75" fill="#475569" />
+        </g>
+      
+        <g transform="translate(554, 190)">
+          <rect x="0" y="3" width="9" height="9" rx="2" fill="#0369a1" />
+          <text x="17" y="12" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161719">Go</text>
+          <text x="184" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52555b">1 repo</text>
+          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#161719">0.4%</text>
+          <rect x="0" y="23" width="238" height="3.5" rx="1.75" fill="#e6e4df" />
+          <rect x="0" y="23" width="4" height="3.5" rx="1.75" fill="#0369a1" />
+        </g>
+      
+        <g transform="translate(292, 244)">
+          <rect x="0" y="3" width="9" height="9" rx="2" fill="#6b7280" />
+          <text x="17" y="12" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#161719">Other</text>
+          <text x="184" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52555b">10 repos</text>
+          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#161719">0.3%</text>
+          <rect x="0" y="23" width="238" height="3.5" rx="1.75" fill="#e6e4df" />
+          <rect x="0" y="23" width="4" height="3.5" rx="1.75" fill="#6b7280" />
+        </g>
+      
+</svg>
