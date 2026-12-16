@@ -152,13 +152,17 @@ interface ThemeTokens {
 const TARGET_USERNAME = process.env.GITHUB_USERNAME ?? "JoseIgnacioGC";
 
 const KNOWN_ORGS: readonly string[] = [
-  "College-Homework-Repos",
-  "Proyecto-sala-de-estudio",
   "Unnamed-Team",
   "busca-tunido",
-  "busca-tunido-requisitos",
   "editnovel",
 ];
+
+const EXCLUDED_ORGS: ReadonlySet<string> = new Set([
+  "College-Homework-Repos",
+  "CrazyLoop-Games",
+  "Proyecto-sala-de-estudio",
+  "busca-tunido-requisitos",
+]);
 
 const EXCLUDED_LANGUAGES: ReadonlySet<string> = new Set([
   "Astro",
@@ -410,7 +414,9 @@ async function fetchProfileStats(token: string): Promise<ProfileStats> {
     createdAt = viewerRes.data.viewer.createdAt;
     useViewer = true;
     for (const org of viewerRes.data.viewer.organizations.nodes) {
-      orgSet.add(org.login);
+      if (!EXCLUDED_ORGS.has(org.login)) {
+        orgSet.add(org.login);
+      }
     }
   } else {
     const userRes = await queryGraphQl<UserMetaResponse>(

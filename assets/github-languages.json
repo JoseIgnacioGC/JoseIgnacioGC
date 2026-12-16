@@ -1,14 +1,11 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "username": "JoseIgnacioGC",
-  "totalBytes": 6055142,
-  "totalRepos": 18,
+  "totalBytes": 7099362,
+  "totalRepos": 24,
   "organizations": [
-    "College-Homework-Repos",
-    "Proyecto-sala-de-estudio",
     "Unnamed-Team",
     "busca-tunido",
-    "busca-tunido-requisitos",
     "editnovel"
   ],
   "excludedLanguages": [
@@ -33,35 +30,43 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 4225428,
-      "percentage": 69.7,
-      "repos": 8,
+      "bytes": 4815459,
+      "percentage": 67.8,
+      "repos": 11,
       "colorLight": "#1d5fd6",
       "colorDark": "#4e92ff"
     },
     {
+      "name": "Rust",
+      "bytes": 1192454,
+      "percentage": 16.8,
+      "repos": 10,
+      "colorLight": "#cf3510",
+      "colorDark": "#ff542b"
+    },
+    {
       "name": "Python",
-      "bytes": 912047,
-      "percentage": 15.1,
+      "bytes": 679023,
+      "percentage": 9.6,
       "repos": 4,
       "colorLight": "#b57c08",
       "colorDark": "#eab038"
     },
     {
-      "name": "Rust",
-      "bytes": 761367,
-      "percentage": 12.6,
-      "repos": 6,
-      "colorLight": "#cf3510",
-      "colorDark": "#ff542b"
-    },
-    {
       "name": "JavaScript",
-      "bytes": 154498,
-      "percentage": 2.6,
-      "repos": 9,
+      "bytes": 373176,
+      "percentage": 5.3,
+      "repos": 12,
       "colorLight": "#0f766e",
       "colorDark": "#2dd4bf"
+    },
+    {
+      "name": "Go",
+      "bytes": 32229,
+      "percentage": 0.5,
+      "repos": 1,
+      "colorLight": "#0369a1",
+      "colorDark": "#38bdf8"
     }
   ]
 }
