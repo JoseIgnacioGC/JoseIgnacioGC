@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "username": "JoseIgnacioGC",
-  "totalBytes": 5600194,
-  "totalRepos": 15,
+  "totalBytes": 5977057,
+  "totalRepos": 17,
   "organizations": [
     "Unnamed-Team",
     "busca-tunido",
@@ -31,31 +31,31 @@
     {
       "name": "TypeScript",
       "bytes": 4058285,
-      "percentage": 72.5,
+      "percentage": 68,
       "repos": 7,
       "colorLight": "#1d5fd6",
       "colorDark": "#4e92ff"
     },
     {
       "name": "Rust",
-      "bytes": 761993,
-      "percentage": 13.6,
-      "repos": 6,
+      "bytes": 1101130,
+      "percentage": 18.4,
+      "repos": 8,
       "colorLight": "#cf3510",
       "colorDark": "#ff542b"
     },
     {
       "name": "Python",
-      "bytes": 674156,
-      "percentage": 12,
-      "repos": 3,
+      "bytes": 710768,
+      "percentage": 11.9,
+      "repos": 4,
       "colorLight": "#b57c08",
       "colorDark": "#eab038"
     },
     {
       "name": "JavaScript",
       "bytes": 103958,
-      "percentage": 1.9,
+      "percentage": 1.7,
       "repos": 7,
       "colorLight": "#0f766e",
       "colorDark": "#2dd4bf"
