@@ -4,7 +4,7 @@
   <line x1="28" y1="48" x2="792" y2="48" stroke="rgba(255, 255, 255, 0.14)" stroke-width="1" />
   <g transform="translate(148, 180)">
     <circle r="59" fill="none" stroke="rgba(255, 255, 255, 0.14)" stroke-width="1" stroke-dasharray="2 4" opacity="0.85" />
-    <path d="M1.514,-93.414A2.5,2.5,0,0,1,4.122,-95.911A96,96,0,1,1,-64.33,71.258A2.5,2.5,0,0,1,-64.437,67.649L-46.881,49.806A2.5,2.5,0,0,1,-43.453,49.678A66,66,0,1,0,3.868,-65.887A2.5,2.5,0,0,1,1.514,-68.382Z" fill="#4e92ff" /><path d="M-66.596,65.524A2.5,2.5,0,0,1,-70.206,65.476A96,96,0,0,1,-73.593,-61.644A2.5,2.5,0,0,1,-69.991,-61.885L-51.509,-45.002A2.5,2.5,0,0,1,-51.254,-41.581A66,66,0,0,0,-48.967,44.252A2.5,2.5,0,0,1,-49.04,47.682Z" fill="#ff542b" /><path d="M-67.948,-64.121A2.5,2.5,0,0,1,-68.034,-67.731A96,96,0,0,1,-16.035,-94.651A2.5,2.5,0,0,1,-13.137,-92.498L-10.019,-67.661A2.5,2.5,0,0,1,-12.044,-64.892A66,66,0,0,0,-46.037,-47.293A2.5,2.5,0,0,1,-49.467,-47.239Z" fill="#eab038" /><path d="M-10.131,-92.875A2.5,2.5,0,0,1,-7.855,-95.678A96,96,0,0,1,-4.122,-95.911A2.5,2.5,0,0,1,-1.514,-93.414L-1.514,-68.382A2.5,2.5,0,0,1,-3.868,-65.887A66,66,0,0,0,-4.368,-65.855A2.5,2.5,0,0,1,-7.014,-68.038Z" fill="#2dd4bf" />
+    <path d="M1.514,-93.414A2.5,2.5,0,0,1,4.122,-95.911A96,96,0,1,1,-58.404,76.19A2.5,2.5,0,0,1,-58.8,72.601L-42.733,53.407A2.5,2.5,0,0,1,-39.326,53.004A66,66,0,1,0,3.868,-65.887A2.5,2.5,0,0,1,1.514,-68.382Z" fill="#4e92ff" /><path d="M-61.123,70.657A2.5,2.5,0,0,1,-64.725,70.899A96,96,0,0,1,-72.826,-62.549A2.5,2.5,0,0,1,-69.221,-62.745L-50.949,-45.635A2.5,2.5,0,0,1,-50.736,-42.212A66,66,0,0,0,-45.258,48.039A2.5,2.5,0,0,1,-45.055,51.463Z" fill="#ff542b" /><path d="M-67.15,-64.956A2.5,2.5,0,0,1,-67.191,-68.566A96,96,0,0,1,-16.035,-94.651A2.5,2.5,0,0,1,-13.137,-92.498L-10.019,-67.661A2.5,2.5,0,0,1,-12.044,-64.892A66,66,0,0,0,-45.449,-47.858A2.5,2.5,0,0,1,-48.879,-47.846Z" fill="#eab038" /><path d="M-10.131,-92.875A2.5,2.5,0,0,1,-7.855,-95.678A96,96,0,0,1,-4.122,-95.911A2.5,2.5,0,0,1,-1.514,-93.414L-1.514,-68.382A2.5,2.5,0,0,1,-3.868,-65.887A66,66,0,0,0,-4.368,-65.855A2.5,2.5,0,0,1,-7.014,-68.038Z" fill="#2dd4bf" />
     <text x="0" y="-4" text-anchor="middle" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="600" fill="#eff0f1">18</text>
     <text x="0" y="16" text-anchor="middle" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#eff0f1">repos</text>
     <text x="0" y="32" text-anchor="middle" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#9ca3af">3 orgs</text>
@@ -14,25 +14,25 @@
           <rect x="0" y="3" width="9" height="9" rx="2" fill="#4e92ff" />
           <text x="17" y="12" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#eff0f1">TypeScript</text>
           <text x="184" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#9ca3af">7 repos</text>
-          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#eff0f1">63.0%</text>
+          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#eff0f1">61.7%</text>
           <rect x="0" y="23" width="238" height="3.5" rx="1.75" fill="rgba(255, 255, 255, 0.08)" />
-          <rect x="0" y="23" width="150" height="3.5" rx="1.75" fill="#4e92ff" />
+          <rect x="0" y="23" width="147" height="3.5" rx="1.75" fill="#4e92ff" />
         </g>
       
         <g transform="translate(554, 82)">
           <rect x="0" y="3" width="9" height="9" rx="2" fill="#ff542b" />
           <text x="17" y="12" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#eff0f1">Rust</text>
           <text x="184" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#9ca3af">9 repos</text>
-          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#eff0f1">24.4%</text>
+          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#eff0f1">25.9%</text>
           <rect x="0" y="23" width="238" height="3.5" rx="1.75" fill="rgba(255, 255, 255, 0.08)" />
-          <rect x="0" y="23" width="58" height="3.5" rx="1.75" fill="#ff542b" />
+          <rect x="0" y="23" width="62" height="3.5" rx="1.75" fill="#ff542b" />
         </g>
       
         <g transform="translate(292, 136)">
           <rect x="0" y="3" width="9" height="9" rx="2" fill="#eab038" />
           <text x="17" y="12" font-family="'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#eff0f1">Python</text>
           <text x="184" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#9ca3af">4 repos</text>
-          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#eff0f1">11.0%</text>
+          <text x="238" y="12" text-anchor="end" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#eff0f1">10.8%</text>
           <rect x="0" y="23" width="238" height="3.5" rx="1.75" fill="rgba(255, 255, 255, 0.08)" />
           <rect x="0" y="23" width="26" height="3.5" rx="1.75" fill="#eab038" />
         </g>
